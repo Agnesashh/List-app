@@ -1,0 +1,15 @@
+
+.App {
+  display: flex;
+  width: auto;
+  height: auto;
+  gap: 50px;
+}
+
+.container{
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+}
+
+

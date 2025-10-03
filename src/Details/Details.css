@@ -1,0 +1,13 @@
+.form-control{
+    background-color: rgb(249, 248, 248)
+}
+
+.cont{
+    margin-bottom: 100px;
+    margin-left: 200px;
+}
+
+.btn-primary{
+    margin-top: 10px;
+    background-color: rgb(170, 204, 234);
+}
